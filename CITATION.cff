@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the Embodied Post-Training preprint."
+title: "Embodied Post-Training"
+type: software
+authors:
+  - family-names: Li
+    given-names: Anni
+repository-code: "https://github.com/lianni0125-hub/embodied-post-training"
+preferred-citation:
+  type: report
+  title: "Proposing Embodied Post-Training: A Framework for Robot Learning through Controller Adaptation"
+  authors:
+    - family-names: Li
+      given-names: Anni
+  year: 2026
+  url: "https://github.com/lianni0125-hub/embodied-post-training/blob/main/docs/paper.pdf"

@@ -17,7 +17,7 @@ Embodied Post-Training (EPT) starts with an operational controller. Engineers ex
 | Panda · Pick and place | Go1 · Lateral push | OpenLoong · Balance |
 |:---:|:---:|:---:|
 | [![Panda](docs/panda.gif)](docs/panda.gif) | [![Go1](docs/go1.gif)](docs/go1.gif) | [![OpenLoong](docs/openloong.gif)](docs/openloong.gif) |
-| Illustrative rerun | Matched replay | Matched replay |
+| [Simulation demo · MP4](docs/panda.mp4) | Matched replay | Matched replay |
 
 Default on the left, verified setting on the right. Selected examples, with [provenance and model credits](docs/media.md).
 

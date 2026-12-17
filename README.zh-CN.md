@@ -17,7 +17,7 @@ EPT 从已经能工作的控制器出发。工程师开放有限且有明确含�
 | Panda 抓放 | Go1 抗侧推 | 青龙保持平衡 |
 |:---:|:---:|:---:|
 | [![Panda](docs/panda.gif)](docs/panda.gif) | [![Go1](docs/go1.gif)](docs/go1.gif) | [![青龙](docs/openloong.gif)](docs/openloong.gif) |
-| 示意性复跑 | 配对重放 | 配对重放 |
+| [仿真演示 · MP4](docs/panda.mp4) | 配对重放 | 配对重放 |
 
 左边使用默认设置，右边调用经过验证的经验。动图为选取的案例，[查看来源和重放说明](docs/media.md)。
 
